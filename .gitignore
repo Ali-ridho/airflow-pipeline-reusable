@@ -1,0 +1,41 @@
+# Credentials & Secrets - JANGAN PERNAH COMMIT!
+.env
+credentials/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Airflow Local Database & Configs
+airflow.db
+airflow.db-shm
+airflow.db-wal
+airflow.cfg
+
+# Airflow Webserver Passwords
+simple_auth_manager_passwords.json*
+
+# Local Environment & Archives
+pyvenv.cfg
+archive/
